@@ -17,6 +17,12 @@ The working creative direction is **Project Haiku**: compact levels, tactile
 rolling, contemplative presentation, and puzzles expressed through a few
 interacting elements rather than instruction-heavy complexity.
 
+![Project Haiku gameplay concept showing a glowing marble on a water
+course](assets/concepts/haiku-gameplay-concept.jpg)
+
+*Early visual concept contributed by Robert Racek (Sid Seatle). It is a mood
+and interaction reference, not a final interface or production asset.*
+
 ## Player Promise
 
 - Rolling the marble feels satisfying before any puzzle is added.
@@ -46,3 +52,11 @@ run is fun.
 
 See [GDD.md](GDD.md) for the working design.
 
+## Early Concept Credits
+
+- **Robert Racek (Sid Seatle)** — Project Haiku visual concept and presentation
+  explorations.
+- **William Grahm (Gurella Gamer)** — original ghost-vs-ghost gameplay pitch.
+
+These credits recognize early creative contributions. Any ownership,
+compensation, or revenue participation is separate and remains to be agreed.

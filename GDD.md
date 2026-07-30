@@ -206,6 +206,13 @@ Potential progression:
 6. Combine surfaces, mechanisms, and multiple echoes.
 7. Create open-ended or shareable performances.
 
+![Early concept sheet exploring water and fire level
+progression](assets/concepts/haiku-level-progression-concept.jpg)
+
+*Concept contributed by Robert Racek (Sid Seatle). The imagery explores mood,
+course silhouettes, and elemental progression; names, UI, and level count are
+not production commitments.*
+
 Failure should return the player to meaningful control quickly. Falling from
 the course resets the current run or returns the marble to a safe point; it
 should not automatically discard useful earlier echoes.
@@ -323,3 +330,13 @@ Not required for the first playable:
 4. Build the one-level gray-box experience.
 5. Playtest game feel and echo comprehension before expanding scope.
 
+## Early Concept Credits
+
+- **Robert Racek (Sid Seatle)** — Project Haiku visual concept and presentation
+  explorations, including the mockups reproduced in this document.
+- **William Grahm (Gurella Gamer)** — original ghost-vs-ghost gameplay pitch,
+  which helped establish the competitive and replay-interaction lineage of the
+  design.
+
+These credits recognize early creative contributions. Any ownership,
+compensation, or revenue participation is separate and remains to be agreed.
