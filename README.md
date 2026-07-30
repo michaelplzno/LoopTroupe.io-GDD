@@ -8,19 +8,55 @@ https://github.com/michaelplzno/LoopTroupe.io
 
 ## High Concept
 
-LoopTroupe.io is a top-down choreography game where each player records short movement loops. Those loops become ghost troupe members that replay on the beat. Over time, dozens or hundreds of synchronized ghosts can push blocks, hold pressure switches, outmaneuver rival troupes, and overcome goals that no single player could solve alone.
+LoopTroupe is a serene 3D marble game about movement, memory, and cooperation
+with your past. Roll through a small floating garden, record a short
+performance, then play the course again alongside a translucent echo of that
+run. Each new pass turns earlier movement into part of the solution.
 
-## Prototype Pillars
+The working creative direction is **Project Haiku**: compact levels, tactile
+rolling, contemplative presentation, and puzzles expressed through a few
+interacting elements rather than instruction-heavy complexity.
 
-- Draw a path with a finger or mouse to add a new troupe member.
-- Every troupe member loops on the shared metronome.
-- Crowds solve spatial problems: pressure plates, block pushing, timing gates, and rival interference.
-- Multiplayer contribution should feel additive even when players are asynchronous.
+![Project Haiku gameplay concept showing a glowing marble on a water
+course](assets/concepts/haiku-gameplay-concept.jpg)
 
-## Initial Questions
+*Early visual concept contributed by Robert Racek (Sid Seatle). It is a mood
+and interaction reference, not a final interface or production asset.*
 
-- Are loops globally shared per room, per level, or per daily challenge?
-- Should the troupe be cooperative only, or can rival troupes steal timing/space?
-- How musical should the system become before it becomes a rhythm game?
-- What is the right cap for visible ghosts before readability collapses?
+## Player Promise
 
+- Rolling the marble feels satisfying before any puzzle is added.
+- Every attempt leaves behind something useful, expressive, or surprising.
+- A completed level becomes a small synchronized performance worth watching.
+- Mobile players can tilt the phone to tilt the world.
+- Touch, keyboard, and gamepad controls provide equivalent ways to play.
+
+## Current Design Pillars
+
+1. **Flow** — momentum, recovery, and readable terrain create tactile pleasure.
+2. **Echoes** — previous runs return as visible participants, not disposable
+   failure states.
+3. **Clarity** — compact levels make timing and cause-and-effect understandable.
+4. **Stillness** — audiovisual presentation creates calm without removing
+   challenge or physical excitement.
+5. **Inclusive control** — sensor input is a signature feature, never a
+   requirement.
+
+## First Playable
+
+The initial experiment is one gray-box garden with an 8–12 second loop, a
+pressure plate, a temporary bridge, and a goal. The first run creates an echo
+that holds the plate; the second crosses the bridge. It should answer whether
+rolling is pleasurable, echoes are predictable, and cooperating with a past
+run is fun.
+
+See [GDD.md](GDD.md) for the working design.
+
+## Early Concept Credits
+
+- **Robert Racek (Sid Seatle)** — Project Haiku visual concept and presentation
+  explorations.
+- **William Grahm (Gurella Gamer)** — original ghost-vs-ghost gameplay pitch.
+
+These credits recognize early creative contributions. Any ownership,
+compensation, or revenue participation is separate and remains to be agreed.
