@@ -1,31 +1,325 @@
-# LoopTroupe.io Game Design Document
+# LoopTroupe — Project Haiku
 
-## Core Loop
+## Status
 
-1. Watch the current troupe replay on the metronome.
-2. Drag a route to record a new ghost loop.
-3. Release to commit that performer to the troupe.
-4. Use the growing crowd to hold switches, shove blocks, screen rivals, or time movement through gates.
-5. Clear the objective and move to a harder stage.
+This document describes the current exploratory direction for LoopTroupe. The
+original 2D path-drawing prototype remains preserved in Git history and in the
+private code repository. Names, theme, and production scope remain provisional
+until the first 3D playable validates the central interaction.
 
-## Game Feel
+## Vision
 
-The player is not directly commanding units moment to moment. They are conducting a little machine made of past performances. The best moments should feel like discovering that a messy crowd has become a precise dance.
+LoopTroupe is a serene 3D marble game about cooperating with recordings of your
+own movement.
 
-## Mechanics Backlog
+The player guides a glass marble across compact floating terrain. At the end of
+a short cycle, the world returns to its starting state and the player's prior
+run reappears as a translucent echo. The player rolls again beside it. Echoes
+can hold mechanisms, strike objects, carry timing information, and help create
+a route that no single marble can complete.
 
-- Beat-quantized loop start and end.
-- Loop erase, mute, solo, and color tagging.
-- Switches requiring minimum ghost counts.
-- Blocks with weight classes.
-- Rival troupe paths that contest space.
-- Level goals that open when multiple conditions are held.
-- Room codes for collaborative sessions.
-- Persistent public challenge boards.
+The desired feeling combines:
 
-## Technical Notes
+- the immediate physical pleasure and readable terrain of a classic marble
+  game;
+- the satisfaction of turning a previous attempt into a plan;
+- the calm, restraint, and natural imagery of a small garden; and
+- the pleasure of watching several simple movements become a composition.
 
-- SWGEngine powers the HTML5 canvas applet.
-- The current backend should start as a WebSocket loop relay.
-- Early state can be in memory; persistence can wait until the core toy is fun.
+The game is not intended to be a passive relaxation app. “Zen” describes focus,
+clarity, and presentation—not the absence of challenge.
+
+## Design Pillars
+
+### Flow
+
+The marble must be enjoyable to control on an empty track. Acceleration,
+momentum, traction, banking, near-falls, and recovery are the foundation of the
+game. Puzzles amplify that foundation rather than replace it.
+
+### Echoes
+
+A completed run becomes part of the next run. Echoes should make the player
+feel accompanied by their own past rather than punished by it. A mistake may
+produce an imperfect performance, but ideally still creates an opportunity to
+adapt.
+
+### Compact Composition
+
+Each level is a short, legible arrangement of terrain and mechanisms. A small
+number of meaningful elements is preferable to a large obstacle course. The
+“haiku” idea should be expressed through constraint and rhythm, not merely
+through visual decoration.
+
+### Calm Readability
+
+Soft presentation must not obscure physical state. Slopes, edges, landing
+areas, moving objects, active mechanisms, echo timing, and the current marble
+must remain easy to read on a phone screen.
+
+### Inclusive Control
+
+Tilting a phone is the signature mobile interaction, but it is not mandatory.
+Every level must remain completable with touch, keyboard, and gamepad input.
+Control choice must not alter objectives, scoring eligibility, or access to
+content.
+
+## Core Play Cycle
+
+1. Survey a compact garden and its goal.
+2. Guide the current marble through one short performance.
+3. Reach the loop boundary, finish the route, or manually commit the run.
+4. Reset transient world state and replay the recorded marble as an echo.
+5. Roll again while using the echo's position, timing, and interactions.
+6. Add another echo when the level calls for it.
+7. Reach the goal condition and watch the completed composition replay.
+
+The target loop duration for the first experiment is 8–12 seconds. This is long
+enough for a meaningful route but short enough that iteration does not become
+tedious.
+
+## Marble and World
+
+The world is a small 3D terrain suspended in a quiet environment. Early levels
+should use broad surfaces, generous recovery zones, and strongly readable
+slopes before introducing narrow paths or demanding speed.
+
+Candidate terrain and interaction vocabulary:
+
+- slopes, bowls, banks, rails, gaps, and moving platforms;
+- pressure stones, gates, bridges, bells, bumpers, and turntables;
+- water currents, wind, sand, moss, ice, and other legible surface behaviors;
+- objects that require a timed impact or sustained presence; and
+- safe resting places where the player can observe the current cycle.
+
+The camera should favor comprehension over spectacle. It may follow or reframe
+the marble, but it must preserve a stable sense of slope and direction.
+
+## Echo Rules
+
+Echo behavior is the largest unresolved design risk. The game needs both the
+predictability of a recording and the credibility of a physical world.
+
+The first prototype should use the following provisional rules:
+
+- The current marble is fully simulated.
+- An echo retraces the recorded run deterministically.
+- The world resets to a known state at the start of each cycle.
+- Echoes activate authored mechanisms at their recorded time and position.
+- Echoes are visually distinct and cannot obscure the current marble.
+- Direct marble-to-marble collision is disabled initially.
+
+This hybrid model prioritizes understandable puzzles. Later experiments may
+compare position replay, input replay, and physically simulated echoes, but
+technical purity is less important than player trust. An echo should do what
+the player reasonably expects it to do.
+
+The player must be able to:
+
+- preview when an echo will reach an important interaction;
+- erase or rerecord a run without restarting the whole level;
+- distinguish current, selected, muted, and remote echoes; and
+- understand which state resets and which state persists.
+
+## Controls
+
+### Mobile Accelerometer / Motion Control
+
+On supported mobile devices, changing the phone's orientation tilts the game
+world and applies force to the marble. This should feel like balancing a small
+physical tray.
+
+Requirements:
+
+- Ask for motion-sensor permission only in response to a clear player action.
+- Explain why permission is requested before showing the platform prompt.
+- Provide a playable non-sensor default when permission is denied,
+  unavailable, interrupted, or unreliable.
+- Calibrate a comfortable neutral angle at the start of play and allow
+  recalibration at any time.
+- Support portrait and landscape orientation according to the final layout.
+- Offer sensitivity, dead-zone, axis inversion, smoothing, and maximum-tilt
+  settings.
+- Pause or safely neutralize input when focus is lost or device orientation
+  changes unexpectedly.
+- Avoid requiring large wrist rotation, a fixed grip, standing, or repeated
+  physical motion.
+
+Motion control should represent the intended fantasy, but browser and device
+differences must never become a progression barrier.
+
+### Touch
+
+A virtual stick or relative drag supplies continuous two-axis tilt. The control
+should be position-independent where possible so the player's hand does not
+cover important terrain. Adjustable size, side, opacity, sensitivity, and
+re-centering behavior should be available.
+
+### Keyboard
+
+Arrow keys and WASD apply two-axis tilt. Input should ramp rather than switch
+the world instantly between flat and maximum tilt. Sensitivity and response
+curve should be adjustable.
+
+### Gamepad
+
+The left stick applies analog tilt. Dead zone, sensitivity, axis inversion, and
+remapping should be supported. Buttons handle commit, restart, camera, pause,
+and recalibration actions.
+
+### Input Equivalence
+
+All schemes control the same abstract pair of tilt values. Gameplay code should
+consume normalized tilt input rather than device-specific events. This keeps
+physics tuning consistent and lets players switch control schemes without
+changing the level rules.
+
+Optional assists may include:
+
+- reduced maximum speed;
+- stronger edge recovery or braking;
+- time scaling during the current run;
+- camera stabilization;
+- trajectory or slope indicators;
+- one-button reset to the last safe rest point; and
+- reduced precision requirements.
+
+## Level Structure
+
+A level should introduce very few ideas and explore their relationships. A
+useful working constraint is three movements:
+
+1. Discover or establish a route.
+2. Use the first echo to change what is possible.
+3. Complete the composition with the earlier movement still present.
+
+This is a guideline, not a mandatory three-run format. Some levels may be a
+single expressive descent; others may require two, three, or more echoes.
+
+Potential progression:
+
+1. Learn rolling, braking, and recovery.
+2. Record and observe one echo.
+3. Use an echo to hold a pressure stone.
+4. Coordinate position and timing.
+5. Use momentum to interact with a physical object.
+6. Combine surfaces, mechanisms, and multiple echoes.
+7. Create open-ended or shareable performances.
+
+Failure should return the player to meaningful control quickly. Falling from
+the course resets the current run or returns the marble to a safe point; it
+should not automatically discard useful earlier echoes.
+
+## First Playable
+
+Build one gray-box level before committing to production art, a title change,
+multiplayer, or a large engine rewrite.
+
+The level contains:
+
+- a starting bowl;
+- a broad curved track for testing acceleration and steering;
+- one pressure stone;
+- one bridge active only while the stone is held;
+- a short route to the goal beyond the bridge;
+- an 8–12 second cycle; and
+- a completion replay showing the current marble and its echo.
+
+Expected solution:
+
+1. The first run reaches and remains on the pressure stone.
+2. That run becomes an echo.
+3. The echo holds the stone while the second run crosses the bridge.
+4. The second run reaches the goal.
+
+The prototype succeeds only if:
+
+- rolling is pleasurable without the puzzle;
+- calibration and all four input families are understandable;
+- the echo reliably performs what the player remembers;
+- the bridge solution is discovered without excessive explanation;
+- rerecording is faster than frustration accumulates; and
+- the completed solution is enjoyable to watch.
+
+## Presentation Direction
+
+“Project Haiku” is a working description for a serene garden world: water,
+stone, bamboo, mist, blossoms, reflected light, and restrained calligraphic
+motifs. These references should form a coherent fictional environment rather
+than a collage of generalized “Zen” symbols.
+
+The marble should feel precious and responsive: glass, water, polished stone,
+metal, or another material with clear motion and contact feedback. Sound is
+especially important. Rolling texture, impacts, bells, water, wind, and sparse
+music can make the player's route audible as well as visible.
+
+Echoes may gradually add notes, ripples, light, or environmental movement.
+Completion should feel like resolving a phrase, not triggering a noisy reward
+screen.
+
+## Technology Direction
+
+LoopTroupe remains a browser game built around the Silverware Games HTML5
+engine. The 3D experiment should extend the engine rather than immediately
+replace its existing time, input, audio, loading, and application conventions.
+
+Likely technical pieces:
+
+- a WebGL rendering extension with scene, camera, lighting, mesh, and asset
+  support;
+- a 2D overlay for menus, prompts, and accessibility controls;
+- normalized tilt input shared by sensor, touch, keyboard, and gamepad;
+- a 3D physics layer, with the recently released Box3D as a leading candidate;
+  and
+- deterministic recording, reset, and echo playback independent of render
+  frame rate.
+
+Box3D's browser integration, WebAssembly binding approach, build size,
+collision support, determinism, and mobile performance need a focused technical
+spike before it becomes a dependency decision.
+
+The first WebGL layer should remain narrow. Its purpose is to make this
+prototype possible, not to turn SWGEngine into a general-purpose editor or
+replace mature rendering libraries.
+
+## Scope Boundaries
+
+Not required for the first playable:
+
+- 30 levels;
+- final garden artwork;
+- a haiku gallery;
+- public leaderboards;
+- persistent accounts;
+- multiplayer or shared echoes;
+- rivals or competitive troupe mechanics;
+- arbitrary mesh destruction;
+- a general-purpose 3D level editor; or
+- a final decision between the LoopTroupe and Haiku names.
+
+## Open Questions
+
+- Is controlling world tilt more satisfying than directly applying force to
+  the marble?
+- Should the camera remain world-aligned when the terrain tilts?
+- Does the whole level tilt, or is “tilt” an input metaphor applied to gravity?
+- Should cycle length be fixed, player-controlled, or tied to reaching rest
+  points?
+- Can an imperfect echo create improvisation, or does it mainly create cleanup
+  work?
+- Which interactions can echoes perform without undermining deterministic
+  replay?
+- How many simultaneous echoes remain readable on a phone?
+- Does “Haiku” become the title, a world within LoopTroupe, or simply the
+  prototype codename?
+- Can Box3D meet browser size, performance, and replay requirements?
+
+## Immediate Work
+
+1. Preserve the original 2D prototype as an archival Git reference.
+2. Validate the Box3D-to-WebAssembly path with a rolling sphere on simple
+   collision geometry.
+3. Add normalized tilt input and a calibration screen.
+4. Build the one-level gray-box experience.
+5. Playtest game feel and echo comprehension before expanding scope.
 
