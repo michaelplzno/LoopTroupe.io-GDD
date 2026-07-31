@@ -44,6 +44,19 @@ feel accompanied by their own past rather than punished by it. A mistake may
 produce an imperfect performance, but ideally still creates an opportunity to
 adapt.
 
+### Harmonic Causality
+
+When an action “clicks,” its physical, visual, musical, and puzzle responses
+should arrive together. Echoes are voices in an ensemble: simultaneous actions
+form harmony, and the final synchronized action resolves the level's phrase.
+
+### Graceful Correction
+
+The challenge is composing a solution, not executing an analog recording with
+machine precision. Rewind, rewrite, snap, settle, and timing aids should remove
+fussy control friction while preserving meaningful choices and the pleasure of
+rolling.
+
 ### Compact Composition
 
 Each level is a short, legible arrangement of terrain and mechanisms. A small
@@ -77,6 +90,102 @@ content.
 The target loop duration for the first experiment is 8–12 seconds. This is long
 enough for a meaningful route but short enough that iteration does not become
 tedious.
+
+## Echo Ball System
+
+The first run establishes a live performance. Switches, panels, crystals,
+impacts, currents, and other meaningful interactions are recorded with the
+marble's path. Committing the run creates an Echo Ball that repeats it while
+the player controls a new live sphere.
+
+Complexity grows through cooperation rather than opposition:
+
+- one echo holds a switch while the live sphere passes;
+- two or three echoes sustain several conditions at once;
+- repeated or simultaneous impacts break a fragile wall;
+- several spheres strengthen a wind or water current; and
+- later compositions may contain four to eight distinct echo parts.
+
+More echoes must not mean recording many nearly identical trips. Each pass
+should add a meaningful voice, and an echo that has reached a sustained role
+may settle there rather than replay irrelevant motion forever.
+
+Four to eight echoes is a readability target for a player's immediate,
+hand-authored composition—not a global limit. The larger game should preserve
+the original LoopTroupe ambition of hundreds or thousands of echoes acting
+together.
+
+The emotional premise is:
+
+> Every journey leaves an echo. Every echo remembers. Together, they open
+> paths no traveler could walk alone.
+
+The game may suggest parallel lives or refracted dimensions through light,
+reflection, and overlapping spaces, but it does not need to explain a literal
+multiverse. The player's imperfect moments are not enemies to defeat; they are
+parts of a larger self learning to move together.
+
+## From Troupe to World Chorus
+
+LoopTroupe should work as a complete single-player game while occasionally
+opening into asynchronous communal challenges. In these spaces, every player
+can contribute one or more useful voices to a shared composition that unfolds
+over hours or days.
+
+A working name for their large objectives is **Chorus Gates**. A gate may be a
+literal sealed path, a dry river, a sleeping garden, a clouded mountain, or
+another world-scale condition. Individual contributions accumulate until the
+community opens, restores, awakens, or transforms it.
+
+Possible communal objectives include:
+
+- sustaining hundreds of pressure points across a vast mechanism;
+- carrying light, water, wind, or song along a route too long for one troupe;
+- striking a structure repeatedly or in discovered harmonic patterns;
+- filling different musical, spatial, or timing roles;
+- maintaining a continuous relay across time zones; and
+- discovering an unintended but delightful collective solution that the
+  designers choose to honor.
+
+The memorable result should resemble a community overcoming something that
+initially appeared impossible. Clever “cheese” is welcome when it expresses
+coordination or discovery rather than exploiting another player.
+
+### Fair Community Gates
+
+The term “gate” must not become an excuse for coercive mobile-game structure.
+
+- The personal campaign remains substantial and playable without a live
+  population.
+- A gate reveals shared world evolution, communal spaces, optional branches,
+  or celebratory content rather than withholding basic controls or paid goods.
+- Old or low-population gates receive scaling, accumulated world assistance,
+  or eventual alternate solutions.
+- Contributions remain useful when made asynchronously.
+- Players can see how their voice helped without being forced into daily
+  attendance, spending, or social recruitment.
+- Completed events leave a replay, monument, soundscape, or accessible archive
+  so later players can experience the community's accomplishment.
+- Griefing, meaningless spam, and a few accounts monopolizing progress must be
+  limited without making sincere participation feel bureaucratic.
+
+### Showing Thousands of Echoes
+
+The simulation, networking, and presentation do not need to treat every
+historical echo as a fully physical marble in every frame.
+
+- Nearby or currently relevant echoes appear as distinct balls.
+- Mid-distance echoes simplify into trails, particles, notes, or grouped
+  movement.
+- Large populations become streams of light, layered harmony, ripples, weather,
+  and visible changes to the world.
+- Server-authoritative event summaries can drive shared mechanisms while
+  selected representative runs preserve individual personality.
+- A player should be able to find or highlight their own contribution within
+  the chorus.
+
+The goal is to make scale emotionally legible: one voice is personal, a small
+troupe is compositional, and a world chorus is sublime.
 
 ## Marble and World
 
@@ -118,8 +227,38 @@ The player must be able to:
 
 - preview when an echo will reach an important interaction;
 - erase or rerecord a run without restarting the whole level;
+- rewind to a useful point and rewrite only the troublesome part of a run;
+- nudge timing without having to reproduce an otherwise successful route;
 - distinguish current, selected, muted, and remote echoes; and
 - understand which state resets and which state persists.
+
+### Commit, Complete, and Restart
+
+- **Complete** reaches the goal and preserves the successful composition.
+- **Commit** intentionally turns the current useful run into an echo.
+- **Restart** abandons or rerecords the current run without automatically
+  cluttering the composition.
+
+Preserving every fall is thematically attractive but should not be the default.
+The player decides which performances join the troupe.
+
+### Correction Toolkit
+
+The exact interface needs prototyping, but useful candidates include:
+
+- a short hold-to-rewind gesture that scrubs the current run backward;
+- local rewrite from the rewind point while retaining the successful opening;
+- magnetic settling near switches, sockets, and safe resting places;
+- a generous activation radius with clear visual anticipation;
+- optional beat or event snapping for timing-sensitive interactions;
+- a small timing nudge for an existing echo;
+- braking assistance and reduced precision requirements; and
+- immediate rerecording of one echo without disturbing the rest.
+
+Assistance should be visible and predictable, never a hidden correction that
+makes the marble feel disconnected from the player's input. High-level play can
+reward graceful execution, but ordinary progress should not require repeated
+pixel-perfect futzing.
 
 ## Controls
 
@@ -264,6 +403,26 @@ Echoes may gradually add notes, ripples, light, or environmental movement.
 Completion should feel like resolving a phrase, not triggering a noisy reward
 screen.
 
+### The Echo Click
+
+An echo activating a mechanism is a signature feedback event. Its sound should
+be concise, warm, recognizable, and satisfying enough that the player wants to
+hear several clicks align.
+
+At that instant:
+
+- the mechanism physically settles or responds;
+- a controlled click, bell, or struck tone sounds;
+- light, a ripple, or another readable visual response travels from the event;
+- the music accepts the event on a compatible pulse when feasible; and
+- simultaneous echo actions produce a chord or complementary voicing rather
+  than louder noise.
+
+Important mechanisms can have distinct timbres while sharing one sonic family.
+The player's growing solution should gradually enrich an uplifting musical
+arrangement. The final action resolves both the puzzle state and the musical
+phrase, making “everything clicks” literal and figurative.
+
 ## Technology Direction
 
 LoopTroupe remains a browser game built around the Silverware Games HTML5
@@ -280,6 +439,10 @@ Likely technical pieces:
   and
 - deterministic recording, reset, and echo playback independent of render
   frame rate.
+
+Later communal modes also require contribution validation, aggregation,
+progress persistence, scalable echo representation, and a way to reconstruct
+or commemorate completed Chorus Gates without replaying every full simulation.
 
 Box3D's browser integration, WebAssembly binding approach, build size,
 collision support, determinism, and mobile performance need a focused technical
@@ -320,6 +483,9 @@ Not required for the first playable:
 - Does “Haiku” become the title, a world within LoopTroupe, or simply the
   prototype codename?
 - Can Box3D meet browser size, performance, and replay requirements?
+- What contribution feels meaningful when thousands of voices share one gate?
+- Which communal objectives reward discovery rather than raw repetition?
+- How should an old Chorus Gate scale when the active population is small?
 
 ## Immediate Work
 
@@ -333,7 +499,8 @@ Not required for the first playable:
 ## Early Concept Credits
 
 - **Robert Racek (Sid Seatle)** — Project Haiku visual concept and presentation
-  explorations, including the mockups reproduced in this document.
+  explorations, including the mockups reproduced in this document; Echo Ball
+  system articulation; and the signature synchronized “echo click” direction.
 - **William Grahm (Gurella Gamer)** — original ghost-vs-ghost gameplay pitch,
   which helped establish the competitive and replay-interaction lineage of the
   design.
