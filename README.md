@@ -30,6 +30,8 @@ and interaction reference, not a final interface or production asset.*
 - A completed level becomes a small synchronized performance worth watching.
 - Echo actions click physically, visually, and musically into harmony.
 - Rewind, rewrite, and snapping prevent precision control from breaking flow.
+- Communal levels can weave hundreds or thousands of player-contributed echoes
+  into a world chorus.
 - Mobile players can tilt the phone to tilt the world.
 - Touch, keyboard, and gamepad controls provide equivalent ways to play.
 
