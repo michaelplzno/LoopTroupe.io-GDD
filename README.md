@@ -29,7 +29,8 @@ and interaction reference, not a final interface or production asset.*
 - Every attempt leaves behind something useful, expressive, or surprising.
 - A completed level becomes a small synchronized performance worth watching.
 - Echo actions click physically, visually, and musically into harmony.
-- Rewind, rewrite, and snapping prevent precision control from breaking flow.
+- Pinball-like recovery turns small mistakes into alternate opportunities while
+  preserving real consequences for careless play.
 - Communal levels can weave hundreds or thousands of player-contributed echoes
   into a world chorus.
 - Mobile players can tilt the phone to tilt the world.

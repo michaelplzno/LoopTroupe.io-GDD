@@ -53,9 +53,22 @@ form harmony, and the final synchronized action resolves the level's phrase.
 ### Graceful Correction
 
 The challenge is composing a solution, not executing an analog recording with
-machine precision. Rewind, rewrite, snap, settle, and timing aids should remove
-fussy control friction while preserving meaningful choices and the pleasure of
-rolling.
+machine precision. Difficulty should have the elasticity of a welcoming
+pinball table: an imperfect shot often reaches a different feature or bonus,
+and a threatened ball creates a chance for a skillful save. A serious mistake
+can cost progress, but it should rarely erase detailed work that the player has
+already proven they can do.
+
+The target is deliberately between two failures:
+
+- **too tight** — tiny control errors invalidate a carefully prepared run and
+  demand tedious repetition; and
+- **too loose** — careless movement always succeeds, so attention and growing
+  mastery do not matter.
+
+The “just right” game redirects small mistakes, makes larger setbacks
+recoverable through skill and persistence, and reserves a full loss for
+repeatedly sloppy play or a genuinely consequential error.
 
 ### Compact Composition
 
@@ -244,21 +257,30 @@ The player decides which performances join the troupe.
 
 ### Correction Toolkit
 
-The exact interface needs prototyping, but useful candidates include:
+Correction begins inside the physical level rather than in an editor. Useful
+systems may include:
 
-- a short hold-to-rewind gesture that scrubs the current run backward;
-- local rewrite from the rewind point while retaining the successful opening;
+- broad recovery lanes that turn an overshot corner into a different route;
+- bumpers, bowls, rails, currents, and catch surfaces that return a threatened
+  ball to play;
+- optional rewards and side interactions reached by imperfect shots;
+- brief ball-save windows after a fall or dangerous launch;
+- earnable safety charges, rest points, or recoveries created by earlier
+  echoes;
 - magnetic settling near switches, sockets, and safe resting places;
 - a generous activation radius with clear visual anticipation;
 - optional beat or event snapping for timing-sensitive interactions;
-- a small timing nudge for an existing echo;
-- braking assistance and reduced precision requirements; and
+- braking assistance and reduced precision requirements;
+- a short hold-to-rewind gesture that scrubs the current run backward;
+- local rewrite from the rewind point while retaining the successful opening;
+- a small timing nudge for an existing echo; and
 - immediate rerecording of one echo without disturbing the rest.
 
 Assistance should be visible and predictable, never a hidden correction that
 makes the marble feel disconnected from the player's input. High-level play can
 reward graceful execution, but ordinary progress should not require repeated
-pixel-perfect futzing.
+pixel-perfect futzing. Rewind and editing are safety nets for valuable
+compositions, not substitutes for playing the marble game.
 
 ## Controls
 
@@ -352,9 +374,27 @@ progression](assets/concepts/haiku-level-progression-concept.jpg)
 course silhouettes, and elemental progression; names, UI, and level count are
 not production commitments.*
 
-Failure should return the player to meaningful control quickly. Falling from
-the course resets the current run or returns the marble to a safe point; it
-should not automatically discard useful earlier echoes.
+### Failure and Recovery Ladder
+
+Failure should return the player to meaningful control quickly. Consequences
+escalate with the seriousness and repetition of the mistake:
+
+1. A near miss continues into another route, interaction, or smaller bonus.
+2. A recoverable error creates an active save opportunity.
+3. A lost live ball returns to a recent rest point or costs a limited resource,
+   time, score, or current-run opportunity.
+4. A failed performance discards or rewrites the current uncommitted run.
+5. Only an exceptional failure state threatens a larger section of the
+   composition, and committed echoes are protected by default.
+
+The worst case to avoid is losing a ball and being required to reproduce a long
+sequence of detailed work that has no remaining uncertainty. Setbacks should
+change the present problem, not make the player repeat solved labor.
+
+Persistence alone should not guarantee progress, however. Ignoring the course,
+making no attempt to recover, or repeatedly playing carelessly eventually loses
+the current ball or run. The system offers chances; the player still has to use
+them.
 
 ## First Playable
 
@@ -384,6 +424,9 @@ The prototype succeeds only if:
 - calibration and all four input families are understandable;
 - the echo reliably performs what the player remembers;
 - the bridge solution is discovered without excessive explanation;
+- a near miss creates a readable recovery or alternate outcome;
+- a lost ball causes a meaningful but modest setback;
+- careless play still fails without erasing committed echo work;
 - rerecording is faster than frustration accumulates; and
 - the completed solution is enjoyable to watch.
 
